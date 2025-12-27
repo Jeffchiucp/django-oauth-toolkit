@@ -33,6 +33,7 @@ Index
 
    install
    getting_started
+   upgrade_guide
    tutorial/tutorial
    rest-framework/rest-framework
    views/views
